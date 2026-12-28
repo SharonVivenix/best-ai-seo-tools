@@ -203,8 +203,8 @@ Prices and plan details change often. Check each vendor before you buy.
 
 ## Related repositories
 
-- [best-ai-optimization-tools](https://github.com/SharonVivenix/best-ai-optimization-tools): 22 AI visibility tools scored on a seven step loop, with a cheapest stack calculator.
-- [best-generative-optimization-tools](https://github.com/SharonVivenix/best-generative-optimization-tools): Best generative optimization tools as a YAML dataset with a Python CLI that picks a plan by rung, budget and engine count.
-- [best-tools-for-tracking-llm-visibility](https://github.com/SharonVivenix/best-tools-for-tracking-llm-visibility): LLM visibility tools filtered by four questions with a shell script.
-- [ai-visibility-toolkit](https://github.com/SharonVivenix/ai-visibility-toolkit): AI visibility toolkit: audit pages for AEO, count AI crawler hits and score brand mentions in ChatGPT answers.
-- [best-claude-seo-agencies](https://github.com/SharonVivenix/best-claude-seo-agencies): Best Claude SEO agencies as an evidence ledger, plus Python to audit Claude crawler access and track Claude rank per client.
+- [best-ai-optimization-tools](https://github.com/SharonVivenix/best-ai-optimization-tools): 22 AI visibility tools scored and priced.
+- [best-generative-optimization-tools](https://github.com/SharonVivenix/best-generative-optimization-tools): pick a GEO tool by budget and engine count.
+- [best-tools-for-tracking-llm-visibility](https://github.com/SharonVivenix/best-tools-for-tracking-llm-visibility): filter LLM visibility tools by four questions.
+- [ai-visibility-toolkit](https://github.com/SharonVivenix/ai-visibility-toolkit): audit pages, AI crawler hits and brand mentions.
+- [best-claude-seo-agencies](https://github.com/SharonVivenix/best-claude-seo-agencies): Claude SEO agencies compared on evidence.
