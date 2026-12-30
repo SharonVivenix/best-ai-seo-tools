@@ -77,7 +77,7 @@ A pass means a crawler can read the page. It does not mean an engine will cite i
 * Which layer the tool works on, and whether the vendor says so plainly.
 * Which AI engines it covers, and how many your entry plan includes.
 * The developer surface: API, MCP server, export, integrations.
-* The entry price as listed in November 2026.
+* The entry price as listed on 30 December, heading into 2027. Semrush, SE Ranking and the monthly Surfer rate showed in euros on that visit, so those dollar figures are carried over.
 * One real limit, written down for every tool.
 * Whether the tool fixes a layer or only reports on it.
 
@@ -93,14 +93,14 @@ Generated from [tools.yaml](tools.yaml) by [render_table.py](render_table.py). R
 | [AIclicks](https://aiclicks.io/) | Measure, Create | $59/mo (3 day trial, card required) | ChatGPT, Perplexity, Claude, Gemini, AI Overviews, AI Mode, Grok and Copilot, 3 of them on Starter | CSV export on every plan, Google Analytics on Pro, private API on Business | Not a technical audit tool, and Google Analytics is the only third party integration so far |
 | [Semrush](https://www.semrush.com/) | Measure | $139.95/mo (free trial) | AI visibility score across ChatGPT and Google, with prompt level and sentiment views | Site audit, keyword research and backlinks in the same account, white label AI reports | Wide feature set that takes a while to learn |
 | [Ahrefs](https://ahrefs.com/brand-radar) | Measure | $29/mo (Starter plan) | Brand Radar shows prompts that mention you, cited URLs and sentiment against competitors | Backlink and SERP data, API v3 access depends on plan | Light on AI specific recommendations |
-| [Surfer SEO](https://surferseo.com/ai-tracker/) | Measure, Create | $59/mo | AI Tracker across ChatGPT, Gemini and Perplexity, with alerts when visibility drops | Content editor, keyword clustering, Google Docs and WordPress integrations | Thin on technical SEO and on AI visibility depth |
-| [SE Ranking](https://seranking.com/) | Measure | $129/mo | AI Visibility Tracker for ChatGPT, Gemini, Perplexity and Google AI Overviews, with competitor benchmarks | White label reports | Broad suite, less specialized than a dedicated AI visibility tool |
-| [Writesonic](https://writesonic.com/) | Measure, Create | $99/mo (free trial) | Share of voice and content gaps, only 3 AI platforms on the three lower plans | AI agents that refresh outdated pages | Wider engine coverage needs the Enterprise plan |
-| [Rank Prompt](https://www.rankprompt.com/) | Measure, Create | $49/mo (a free plan is also listed) | Six AI engines on every plan, including Claude and Grok, with multi location tracking | Free plan with API and MCP access, articles publish straight to WordPress | Monthly credits do not roll over, white label reports start at the Agency plan |
-| [Aiso](https://getaiso.com/) | Fetch, Markup, Measure | $19/mo | Panel of 10M+ consented human and AI conversations across ChatGPT, Claude, Perplexity, Gemini and Copilot | Crawlability audits and schema fixes | Several modules are still marked coming soon on some plans |
-| [Nightwatch](https://nightwatch.io/) | Measure | €99/mo | Google, Bing and YouTube plus ChatGPT, Claude and Gemini, down to zip code level | Tracks AI Overviews, featured snippets and local packs, customizable reports | Built for tracking, not for fixing what it finds |
+| [Surfer SEO](https://surferseo.com/ai-tracker/) | Measure, Create | $59/mo (Discovery plan, $49 billed yearly) | AI Tracker across ChatGPT, Gemini and Perplexity, with alerts when visibility drops | Content editor, keyword clustering, Google Docs and WordPress integrations | Thin on technical SEO and on AI visibility depth |
+| [SE Ranking](https://seranking.com/) | Measure | $129/mo (14 day trial) | AI Visibility Tracker for ChatGPT, Gemini, Perplexity and Google AI Overviews, with competitor benchmarks | White label reports | Broad suite, less specialized than a dedicated AI visibility tool |
+| [Writesonic](https://writesonic.com/) | Measure, Create | $99/mo (7 day trial, $79 billed yearly) | Share of voice and content gaps, 3 AI platforms of your choice on the three lower plans | AI agents that refresh outdated pages | Wider engine coverage needs the Enterprise plan |
+| [Rank Prompt](https://www.rankprompt.com/) | Measure, Create | $49/mo (a free plan is also listed) | Nine AI engines on every plan, including Claude and Grok, with multi location tracking | Free plan with API and MCP access, articles publish straight to WordPress | Monthly credits do not roll over, white label reports start at the Agency plan |
+| [Aiso](https://getaiso.com/) | Fetch, Markup, Measure | $100/mo (14 day trial, no card) | Millions of real AI conversations from public datasets, tracking across ChatGPT, Gemini, Claude, Grok, DeepSeek and Copilot | Crawlability audits and schema fixes | The entry plan is capped at 50 prompts |
+| [Nightwatch](https://nightwatch.io/) | Measure | €99/mo (€79 billed yearly) | Google, Bing and YouTube plus ChatGPT, Claude and Gemini, down to zip code level | Tracks AI Overviews, featured snippets and local packs, customizable reports | Built for tracking, not for fixing what it finds |
 | [Search Atlas](https://www.searchatlas.com/) | Markup, Create | $99/mo | OTTO AI assistant runs audits, fixes technical issues and pushes changes live | Automated schema fixes and content generation | Highest cost of the group for what you use, best fit for agencies |
-| [Alli AI](https://www.alli.ai/) | Fetch, Markup | $299/mo | AI Search Visibility Engine serves static HTML so AI crawlers can read React, Vue and Angular sites | Live Editor for site changes without a developer, AI Schema and Internal Linking modules | Narrow focus, not a content tool |
+| [Alli AI](https://www.alliai.com/) | Fetch, Markup | $299/mo | AI Search Visibility Engine serves static HTML so AI crawlers can read React, Vue and Angular sites | Live Editor for site changes without a developer, AI Schema and Internal Linking modules | Narrow focus, not a content tool |
 | [StoreRank.ai](https://www.storerank.ai/) | Markup, Measure | $29/mo | Tracks ChatGPT, Claude, Perplexity and Gemini and ties visibility to traffic, orders and revenue | AI optimized schema markup, FAQ generation from People Also Ask data, llms.txt management | Ecommerce only |
 | [Google Search Console](https://search.google.com/search-console/about) | Data | Free | First party impressions, clicks, indexing and site health | Search Console API for automation | No AI visibility tracking and no content creation |
 <!-- TABLE:END -->
@@ -131,15 +131,15 @@ An AI Visibility Tracker for ChatGPT, Gemini, Perplexity and Google AI Overviews
 
 ### 6. Writesonic
 
-Writesonic grew from a writing tool into a visibility platform. It reports share of voice and content gaps, and AI agents refresh pages that have gone stale. From $99 a month with a free trial. The three lower plans track only three platforms (ChatGPT, Gemini and Google AI Overviews), and wider coverage needs Enterprise.
+Writesonic grew from a writing tool into a visibility platform. It reports share of voice and content gaps, and AI agents refresh pages that have gone stale. From $99 a month with a free trial. The three lower plans track three platforms of your choice, and wider coverage needs Enterprise.
 
 ### 7. Rank Prompt
 
-The most developer friendly entry plan on the list. Every plan tracks six AI engines, Claude and Grok included, and one prompt set can be applied to every location of a multi location business. Articles publish straight to WordPress, and the free plan includes API and MCP access. Paid plans start at $49 a month. Monthly credits do not roll over, and white label reports start at the Agency plan.
+The most developer friendly entry plan on the list. Every plan tracks nine AI engines, Claude and Grok included, and one prompt set can be applied to every location of a multi location business. Articles publish straight to WordPress, and the free plan includes API and MCP access. Paid plans start at $49 a month. Monthly credits do not roll over, and white label reports start at the Agency plan.
 
 ### 8. Aiso
 
-Aiso works from a panel of more than 10 million consented conversations between people and AI assistants across ChatGPT, Claude, Perplexity, Gemini and Copilot, so you see the questions people really typed instead of prompts someone guessed. It adds crawlability audits and schema fixes. From $19 a month. Several modules, including the content engine and alerts, are still marked coming soon on some plans.
+Aiso works from millions of real AI conversations in public datasets and tracks ChatGPT, Gemini, Claude, Grok, DeepSeek and Copilot, so you see the questions people really typed instead of prompts someone guessed. It adds crawlability audits and schema fixes. From $100 a month with a 14 day trial. The entry plan is capped at 50 prompts.
 
 ### 9. Nightwatch
 
@@ -169,7 +169,7 @@ Agencies that resell visibility reports tend to sit on white label tooling such 
 
 ## Picking a stack
 
-* **One developer, small budget.** `ai_seo_check.py`, Google Search Console, and one tracker at an entry price: Aiso at $19, Rank Prompt at $49 or AIclicks at $59.
+* **One developer, small budget.** `ai_seo_check.py`, Google Search Console, and one tracker at an entry price: Rank Prompt at $49, AIclicks at $59 or Aiso at $100.
 * **Shopify store.** StoreRank.ai covers schema, `llms.txt` and revenue attribution in one product.
 * **React, Vue or Angular site.** Run the script first. If the first response is empty, Alli AI changes what crawlers receive, and server rendering fixes it at the source.
 * **Agency.** SE Ranking or Semrush for white label reports, Search Atlas if you want automation to do the fixing.
